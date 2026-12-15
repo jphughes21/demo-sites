@@ -45,12 +45,15 @@ iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:16px}
 footer{background:var(--d);color:#ccc;padding:32px 0;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .callbar{display:none}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:40;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='180'%3E%3Ctext x='130' y='95' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23808080' fill-opacity='0.18' transform='rotate(-28 130 90)'%3EJH Web%3C/text%3E%3C/svg%3E") repeat}
+.wm-badge{position:fixed;right:16px;bottom:16px;z-index:41;background:rgba(17,17,17,.85);color:#fff;font:600 13px Inter,system-ui,sans-serif;padding:8px 14px;border-radius:999px;pointer-events:none;letter-spacing:.02em;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 @media(max-width:760px){
  .about .wrap,.contact .wrap{grid-template-columns:1fr}
  .hero{padding:80px 0 90px}
  nav .btn{display:none}
  .callbar{display:block;position:fixed;bottom:0;left:0;right:0;background:var(--a);color:#fff;text-align:center;padding:16px;font-weight:600;text-decoration:none;z-index:9}
  footer{padding-bottom:80px}
+ .wm-badge{bottom:68px;right:12px}
 }
 </style>
 </head>
@@ -86,7 +89,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div><iframe title="Map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-102.393838,31.886791499999998,-102.381838,31.8947915&layer=mapnik&marker=31.8907915,-102.387838"></iframe></div>
 </div></section>
 
-<footer><div class="wrap"><span>&copy; 1385 Barber Shop &middot; Odessa, TX</span><span>Demo website</span></div></footer>
+<footer><div class="wrap"><span>&copy; 1385 Barber Shop &middot; Odessa, TX</span><span>Demo website by JH Web</span></div></footer>
 <a class="callbar" href="tel:4322021055">Tap to call (432) 202-1055</a>
+<div class="wm" aria-hidden="true"></div>
+<div class="wm-badge">Demo by JH Web</div>
 </body>
 </html>
